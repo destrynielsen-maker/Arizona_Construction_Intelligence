@@ -174,6 +174,41 @@ def read_arcgis(config, start, end):
     return [(record, source) for record in records]
 
 
+def socrata(source, **params):
+    with request(f"{source}?{urlencode(params)}") as response:
+        return json.load(response)
+
+
+def read_socrata(config, start, end):
+    source = config["source_url"]
+    date_field, id_field, oid_field = config["date_field"], config["id_field"], config["oid_field"]
+    stop = end + timedelta(days=1)
+    where = (
+        f"({config.get('where', '1=1')}) AND {id_field} IS NOT NULL"
+        f" AND {date_field} >= '{start}T00:00:00'"
+        f" AND {date_field} < '{stop}T00:00:00'"
+    )
+    count_query = {"$select": "count(*) AS total", "$where": where}
+    count = int(socrata(source, **count_query)[0]["total"])
+    limit = config.get("page_size", 500)
+    columns = configured_fields(config)
+    records = []
+    for offset in range(0, count, limit):
+        page = socrata(source, **{
+            "$select": ",".join(columns), "$where": where, "$order": f"{oid_field} ASC",
+            "$offset": offset, "$limit": limit,
+        })
+        if len(page) != min(limit, count - offset):
+            raise RuntimeError(f"Socrata page at offset {offset} has unexpected length")
+        records.extend({**dict.fromkeys(columns), **record} for record in page)
+    row_ids = {record[oid_field] for record in records}
+    if len(row_ids) != count or None in row_ids or "" in row_ids:
+        raise RuntimeError("Socrata row identifiers did not reconcile to the count")
+    if int(socrata(source, **count_query)[0]["total"]) != count:
+        raise RuntimeError("Socrata count changed during pagination")
+    return [(record, source) for record in records]
+
+
 def read_csv(config, start, end):
     template = config["source_url"]
     urls = (
@@ -203,6 +238,9 @@ def read_csv(config, start, end):
 
 
 def detail_url(config, link, number):
+    if config["adapter"] == "socrata":
+        params = {config["id_field"]: number, "$select": ",".join(configured_fields(config))}
+        return f"{link}?{urlencode(params)}"
     if config["adapter"] != "arcgis":
         return link
     safe_number = number.replace("'", "''")
@@ -271,7 +309,7 @@ def normalize(config, source, row, issued):
 
 
 def pull_layer(config, start, end, civil_timezone):
-    readers = {"arcgis": read_arcgis, "csv": read_csv}
+    readers = {"arcgis": read_arcgis, "csv": read_csv, "socrata": read_socrata}
     loader = readers[config["adapter"]]
     accepted = {}
     for raw, source in loader(config, start, end):

@@ -4,6 +4,8 @@ The first collector covers Phoenix. City of Phoenix permits carrying the Commerc
 
 Tucson coverage includes verified commercial buildings, single-family homes and duplexes from the city GIS. The collector requires an official issue date and consistent work class, structure and permit status. The GIS stores the local issue date as midnight UTC. Tucson record IDs stay separate from Phoenix records. [Commercial source](https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81) · [Residential source](https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85)
 
+Mesa coverage includes detached new single-family homes with a verified issue date in the city’s open building-permit data. Each qualifying row matches the Residential Permit record type, detached single-family work type, and new-residential flag. The broader commercial work class also contains alterations, site work, and tenant improvements. [Mesa source](https://data.mesaaz.gov/Development-Services/Building-Permits-Commercial-Residential-and-Signs-/m2kk-w2hz)
+
 - [Dashboard](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/data/permits.csv)
