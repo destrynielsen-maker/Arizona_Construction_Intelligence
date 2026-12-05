@@ -1,0 +1,28 @@
+{
+  "state": "AZ",
+  "issuer": "Phoenix",
+  "county": null,
+  "attribution": "City of Phoenix Planning and Development",
+  "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1",
+  "adapter": "arcgis",
+  "oid_field": "OBJECTID",
+  "id_field": "PER_NUM",
+  "date_field": "PER_ISSUE_DATE",
+  "date_format": "epoch_ms",
+  "date_timezone": "America/Phoenix",
+  "date_utc_offset_minutes": -420,
+  "where": "SCOPE_CODE = 'COM NEW' AND PER_TYPE IN ('BLD','BLDS','S','SE','SME','SPE','SPM')",
+  "fields": {
+    "address": "STREET_FULL_NAME",
+    "project_name": "PERMIT_NAME",
+    "permit_type": "PER_TYPE_DESC",
+    "source_status": "PERMIT_STAT"
+  },
+  "scope": "City of Phoenix permits carrying the Commercial New scope code and an explicit issue date, limited to permit types that include structural work. Includes structural shells. Residential permits and trade-only records are outside this source configuration.",
+  "classification_fallback": "COMMERCIAL",
+  "excluded_ids": ["26011272", "260037-05"],
+  "control": {
+    "id": "26011337",
+    "date": "2026-12-02"
+  }
+}
