@@ -1,0 +1,18 @@
+{
+  "state": "AZ",
+  "issuer": "Phoenix",
+  "record_kind": "building_permit",
+  "source_name": "City of Phoenix Planning and Development",
+  "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1",
+  "status": "successful",
+  "freshness": "fresh",
+  "last_attempt_at": "2026-12-05T21:30:35+00:00",
+  "last_successful_refresh": "2026-12-05T21:30:35+00:00",
+  "latest_official_record_date": "2026-12-04",
+  "latest_collected_record_date": "2026-12-04",
+  "coverage_start": "2026-09-07",
+  "coverage_end": "2026-12-05",
+  "collected_count": 71,
+  "retained_count": 71,
+  "limitation": "City of Phoenix permits carrying the Commercial New scope code and an explicit issue date, limited to permit types that include structural work. Includes structural shells. Residential permits and trade-only records are outside this source configuration."
+}
