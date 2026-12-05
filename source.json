@@ -24,5 +24,63 @@
   "control": {
     "id": "26011337",
     "date": "2026-12-02"
-  }
+  },
+  "additional_sources": [
+    {
+      "state": "AZ",
+      "issuer": "Tucson",
+      "city": "Tucson",
+      "county": "Pima",
+      "adapter": "arcgis",
+      "oid_field": "OBJECTID",
+      "id_field": "NUMBER",
+      "date_field": "ISSUEDATE",
+      "date_format": "epoch_ms",
+      "date_utc_offset_minutes": 0,
+      "fields": {
+        "address": "ADDRESS",
+        "project_name": "PROJECTNAME",
+        "permit_type": "WORKCLASS",
+        "source_status": "STATUS",
+        "valuation": "VALUE"
+      },
+      "attribution": "City of Tucson Planning and Development Services GIS",
+      "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer",
+      "scope": "City of Tucson verified new commercial building, single-family and duplex permits with official issue dates. Commercial records require consistent structural and Census codes. Residential records require matching Census codes and project descriptions. Trade-only, model, accessory, finals-only, conflicting and restricted records are excluded.",
+      "layers": [
+        {
+          "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81",
+          "where": "TYPE = 'Commercial Building' AND WORKCLASS = 'Commercial New Building Permit' AND StructureType = 'Commercial/Industrial Building' AND (CensusCode LIKE '320 %' OR CensusCode LIKE '322 %' OR CensusCode LIKE '327 %' OR CensusCode LIKE '328 %') AND STATUS IN ('Issued', 'Inspections', 'Completed', 'Closed', 'Finaled', 'Final', 'Expired') AND UPPER(DESCRIPTION) NOT LIKE 'RESTRICTED RECORD%' AND UPPER(DESCRIPTION) NOT LIKE '%FABRIC SHADE STRUCTURE%' AND UPPER(DESCRIPTION) NOT LIKE '%RESTAMP ONLY%' AND UPPER(DESCRIPTION) NOT LIKE '%FINAL%ONLY%'",
+          "classification_fallback": "COMMERCIAL",
+          "excluded_ids": [
+            "TC-COM-0426-00616",
+            "TC-COM-0726-01075",
+            "TC-COM-0826-01299"
+          ],
+          "control": {
+            "id": "TC-COM-0326-00301",
+            "date": "2026-11-24"
+          }
+        },
+        {
+          "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85",
+          "where": "TYPE = 'Residential Building - One or Two Family' AND WORKCLASS = 'New Dwelling Permit' AND STATUS IN ('Issued', 'Inspections', 'Completed', 'Closed', 'Finaled', 'Final', 'Expired') AND UPPER(DESCRIPTION) NOT LIKE '%ACCESSORY DWELLING%' AND UPPER(DESCRIPTION) NOT LIKE '%ADU%' AND UPPER(DESCRIPTION) NOT LIKE '%CASITA%' AND UPPER(DESCRIPTION) NOT LIKE '%FINAL%ONLY%' AND ((CensusCode = '101 - Single Family Residence' AND (UPPER(DESCRIPTION) LIKE '%SFR%' OR UPPER(DESCRIPTION) LIKE '%SINGLE FAMILY%' OR UPPER(DESCRIPTION) LIKE '%SINGLE-FAMILY%') AND UPPER(DESCRIPTION) NOT LIKE '%DUPLEX%') OR (CensusCode = '103 - Duplex' AND UPPER(DESCRIPTION) LIKE '%DUPLEX%'))",
+          "classification_field": "CensusCode",
+          "classification_by_value": {
+            "101 - Single Family Residence": "SINGLE_FAMILY",
+            "103 - Duplex": "MULTIFAMILY"
+          },
+          "excluded_ids": [
+            "TC-RES-1026-05694",
+            "TC-RES-1026-05621",
+            "TC-RES-1024-05993"
+          ],
+          "control": {
+            "id": "TC-RES-1026-06076",
+            "date": "2026-11-24"
+          }
+        }
+      ]
+    }
+  ]
 }
