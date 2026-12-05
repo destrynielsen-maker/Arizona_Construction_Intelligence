@@ -81,6 +81,40 @@
           }
         }
       ]
+    },
+    {
+      "state": "AZ",
+      "issuer": "Mesa",
+      "city": "Mesa",
+      "county": "Maricopa",
+      "attribution": "City of Mesa Development Services Building Permits",
+      "attribution_url": "https://data.mesaaz.gov/Development-Services/Building-Permits-Commercial-Residential-and-Signs-/m2kk-w2hz",
+      "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json",
+      "adapter": "socrata",
+      "oid_field": "rowid",
+      "id_field": "permit_number",
+      "date_field": "issued_date",
+      "date_format": "iso",
+      "date_utc_offset_minutes": -420,
+      "where": "permit_type = 'RES' AND record_type = 'Residential Permit' AND type_of_work = 'Single Family (Detached)' AND new_residential_permit = 'Y' AND status = 'Issued'",
+      "fields": {
+        "address": "property_address",
+        "description": "description_of_work",
+        "permit_type": "type_of_work",
+        "source_status": "status",
+        "contractor": "contractor_name",
+        "valuation": "job_value",
+        "units": "number_of_dwellings"
+      },
+      "classification_fallback": "SINGLE_FAMILY",
+      "scope": "City of Mesa issued detached new single-family homes with an explicit issue date and matching residential record, work type and new-residential flag. The public feed includes retained issuances. Additions, accessory dwellings, mobile installations, commercial scope, permit applications, and trade work are outside this collection.",
+      "excluded_ids": [
+        "PMT26-20448"
+      ],
+      "control": {
+        "id": "PMT26-20680",
+        "date": "2026-12-03"
+      }
     }
   ]
 }

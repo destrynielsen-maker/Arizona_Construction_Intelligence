@@ -12,7 +12,8 @@ class MultiIssuerTests(unittest.TestCase):
     @patch("collect.pull_layer")
     def test_tucson_scopes_reconcile_controls_and_reject_shared_ids(self, layer):
         config_path = Path(__file__).resolve().parents[1] / "source.json"
-        tucson, = collect.load_json(config_path, {})["additional_sources"]
+        sources = collect.load_json(config_path, {})["additional_sources"]
+        tucson = next(source for source in sources if source["issuer"] == "Tucson")
         commercial, residential = tucson["layers"]
         first = {"AZ:TUCSON:TC-COM-0326-00301": {
             "permit_id": "TC-COM-0326-00301", "issue_date": "2026-11-24",
