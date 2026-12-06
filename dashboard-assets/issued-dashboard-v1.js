@@ -42,6 +42,8 @@
   function officialEvidence(record) {
     const url = httpUrl(record.source_url);
     if (!url) return null;
+    if (record.issuer === 'Maricopa County' && ['maricopa.gov', 'www.maricopa.gov'].includes(url.hostname)
+      && /^\/ArchiveCenter\/ViewFile\/Item\/\d+$/i.test(url.pathname)) return url.href;
 
     // Civic Access links identify an individual permit by its official detail UUID.
     if (/^#\/permit\/[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}\/?$/i.test(url.hash)) return url.href;
@@ -88,7 +90,8 @@
     const cells = [
       ['Project or address', site], ['Issuer', record.issuer], ['Permit', detail],
       ['Issued', record.issue_date], ['Permit type', permitType(record)],
-      ['Official evidence', evidence ? evidenceLink(evidence, 'Official record') : 'Unavailable']
+      ['Official evidence', evidence
+        ? evidenceLink(evidence, record.issuer === 'Maricopa County' ? 'County workbook' : 'Official record') : 'Unavailable']
     ];
     for (const [label, content] of cells) {
       const cell = document.createElement('td');

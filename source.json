@@ -20,7 +20,10 @@
   },
   "scope": "City of Phoenix permits carrying the Commercial New scope code and an explicit issue date, limited to permit types that include structural work. Includes structural shells. Residential permits and trade-only records are outside this source configuration.",
   "classification_fallback": "COMMERCIAL",
-  "excluded_ids": ["26011272", "260037-05"],
+  "excluded_ids": [
+    "26011272",
+    "260037-05"
+  ],
   "control": {
     "id": "26011337",
     "date": "2026-12-02"
@@ -138,6 +141,41 @@
             "date": "2026-12-03"
           }
         }
+      ]
+    },
+    {
+      "state": "AZ",
+      "issuer": "Maricopa County",
+      "county": "Maricopa",
+      "attribution": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "attribution_url": "https://esd.maricopa.gov/1629/Construction-Permit-Information",
+      "source_url": "https://www.maricopa.gov/Archive.aspx?AMID=128",
+      "adapter": "maricopa_weekly_xlsx",
+      "id_field": "permit_number",
+      "date_field": "issue_date",
+      "date_format": "iso",
+      "date_utc_offset_minutes": -420,
+      "window_days": 30,
+      "freshness_days": 21,
+      "fields": {
+        "address": "address",
+        "description": "description",
+        "permit_type": "permit_type",
+        "source_status": "source_status",
+        "valuation": "valuation",
+        "units": "units",
+        "city": "city",
+        "contractor": "contractor"
+      },
+      "scope": "County-published weekly permit records, marked Unofficial Copy by the issuer. Initial scope is unincorporated Maricopa County Production and New Construction residential permits with a documented single-family residence and an explicit Permit Issue Date, using the two latest consecutive reports. Accessory, revision, standard-plan, trade, manufactured and multi-unit work are excluded.",
+      "classification_fallback": "SINGLE_FAMILY",
+      "control": {
+        "id": "BLDR2606718",
+        "date": "2026-11-23"
+      },
+      "excluded_ids": [
+        "BLDR2607708",
+        "BLDR2608047"
       ]
     }
   ]
