@@ -96,7 +96,6 @@
       "date_field": "issued_date",
       "date_format": "iso",
       "date_utc_offset_minutes": -420,
-      "where": "permit_type = 'RES' AND record_type = 'Residential Permit' AND type_of_work = 'Single Family (Detached)' AND new_residential_permit = 'Y' AND status = 'Issued'",
       "fields": {
         "address": "property_address",
         "description": "description_of_work",
@@ -106,15 +105,40 @@
         "valuation": "job_value",
         "units": "number_of_dwellings"
       },
-      "classification_fallback": "SINGLE_FAMILY",
-      "scope": "City of Mesa issued detached new single-family homes with an explicit issue date and matching residential record, work type and new-residential flag. The public feed includes retained issuances. Additions, accessory dwellings, mobile installations, commercial scope, permit applications, and trade work are outside this collection.",
-      "excluded_ids": [
-        "PMT26-20448"
-      ],
-      "control": {
-        "id": "PMT26-20680",
-        "date": "2026-12-03"
-      }
+      "scope": "City of Mesa issued detached single-family homes and a narrow set of full primary new commercial office and warehouse buildings, including structural shells. Commercial descriptions must explicitly identify the new primary building. Applications, alterations, trade-only, partial packages, accessory work and other commercial uses are outside this scope.",
+      "layers": [
+        {
+          "where": "permit_type = 'RES' AND record_type = 'Residential Permit' AND type_of_work = 'Single Family (Detached)' AND new_residential_permit = 'Y' AND status = 'Issued'",
+          "classification_fallback": "SINGLE_FAMILY",
+          "excluded_ids": [
+            "PMT26-20448"
+          ],
+          "control": {
+            "id": "PMT26-20680",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "where": "permit_type = 'COM' AND record_type = 'Commercial Permit' AND type_of_work = 'Commercial/Industrial Projects' AND status = 'Issued'",
+          "include_patterns": {
+            "description_of_work": "(?i)^\\s*(?:(?:development|construction)\\s+of\\s+(?:a\\s+)?)?new\\s+(?:(?!\\b(?:additions?|temporary|accessory|canop(?:y|ies)|foundation|footings?|tenant\\s+improvement|grading|site\\s+work)\\b)[^.!?])*?\\b(?:office(?:\\s+(?:and|&)\\s+warehouse)?|warehouse(?:\\s+(?:and|&)\\s+office)?)\\s+(?:building|bldg)\\b"
+          },
+          "exclude_patterns": {
+            "description_of_work": "(?i)\\b(?:(?:foundation|footings?|piling|groundwork|framing|steel|panels?|underground|under[\\s-]*slab|canop(?:y|ies)|fa[cç]ades?|utilities|utility\\s+connections?|mechanical|plumbing|electrical|tenant\\s+(?:improvements?|finish(?:[\\s-]*out)?|fit[\\s-]*out))(?:\\s+(?:replacement|repairs?|installation|modifications?))?\\s+only|(?:scope(?:\\s+of\\s+work)?|(?:this\\s+)?permit|work)\\s+(?:is\\s+)?(?:limited\\s+to|restricted\\s+to|consists\\s+only\\s+of|(?:covers?|includes?|provides?\\s+for)\\s+only)[^.!?]*?\\b(?:foundation|footings?|piling|groundwork|framing|steel|panels?|underground|under[\\s-]*slab|canop(?:y|ies)|fa[cç]ades?|utilities|utility\\s+connections?|mechanical|plumbing|electrical|tenant\\s+(?:improvements?|finish(?:[\\s-]*out)?|fit[\\s-]*out))|(?:tilt[\\s-]*up\\s+(?:concrete\\s+)?panels?|framing|steel)\\s+package)\\b"
+          },
+          "classification_fallback": "COMMERCIAL",
+          "excluded_ids": [
+            "PMT25-15239",
+            "PMT26-09976",
+            "PMT26-13328",
+            "PMT26-17530"
+          ],
+          "control": {
+            "id": "PMT26-08579",
+            "date": "2026-12-03"
+          }
+        }
+      ]
     }
   ]
 }
