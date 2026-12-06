@@ -59,9 +59,7 @@ class ArchiveLinks(HTMLParser):
         label = LABEL.fullmatch(clean("".join(parts)))
         if label:
             published = datetime.strptime(label[1], "%B %d, %Y").date()
-            if published in self.reports and self.reports[published] != link:
-                raise ValueError("County archive has competing workbook links for one release date")
-            self.reports[published] = link
+            self.reports.setdefault(published, set()).add(link)
 
 
 def official_url(url, report=False):
@@ -212,7 +210,10 @@ def read_weekly_reports(index, fetch, start, end):
     covered_start = None
     covered_end = None
     for released in releases:
-        url = urljoin(index, parser.reports[released])
+        links = parser.reports[released]
+        if len(links) != 1:
+            raise ValueError("County archive has competing workbook links for a selected release date")
+        url = urljoin(index, next(iter(links)))
         payload, report_url = download(fetch, url, report=True)
         rows, first, last = parse_report(payload, released)
         if covered_end and first != covered_end + timedelta(days=1):

@@ -4,7 +4,7 @@ import unittest
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
-from maricopa_weekly import HEADERS, parse_report
+from maricopa_weekly import HEADERS, parse_report, read_weekly_reports
 
 
 def workbook_rows(*rows):
@@ -54,3 +54,37 @@ class MaricopaWeeklyTests(unittest.TestCase):
             parse_report(workbook_rows(self.title, header, self.first), self.published)
         with self.assertRaisesRegex(ValueError, "duplicate official permit number"):
             parse_report(workbook_rows(self.title, HEADERS, self.first, self.first), self.published)
+
+    def test_historical_archive_duplicates_do_not_mask_latest_issues(self):
+        labels = {
+            "November 30, 2026": ("6567",),
+            "November 23, 2026": ("6566",),
+            "September 25, 2023": ("5702", "5703"),
+        }
+        records = {
+            "6566": workbook_rows(
+                {"A": "PND Issued Permits Weekly 11/16/2026 - 11/22/2026"},
+                HEADERS, {**self.first, "C": "BLDR2607904", "D": "11/16/2026"},
+            ),
+            "6567": workbook_rows(self.title, HEADERS, self.first),
+        }
+
+        def fetch(url):
+            if url.endswith("AMID=128"):
+                response = BytesIO("".join(
+                    f'<a href="/Archive.aspx?ADID={item}">Weekly Permit Activity Report {day}</a>'
+                    for day, ids in labels.items() for item in ids
+                ).encode("utf-8"))
+            else:
+                response = BytesIO(records[url.split("ADID=")[1]])
+            response.geturl = lambda: url
+            return response
+
+        index = "https://www.maricopa.gov/Archive.aspx?AMID=128"
+        start, end = date(2026, 11, 7), date(2026, 12, 6)
+        rows, coverage = read_weekly_reports(index, fetch, start, end)
+        self.assertEqual([row["permit_number"] for row, _ in rows], ["BLDR2607904", "BLDR2606718"])
+        self.assertEqual(coverage, (date(2026, 11, 16), date(2026, 11, 29)))
+        labels["November 30, 2026"] = ("6567", "7000")
+        with self.assertRaisesRegex(ValueError, "competing workbook links for a selected release"):
+            read_weekly_reports(index, fetch, start, end)
