@@ -179,6 +179,16 @@ def socrata(source, **params):
         return json.load(response)
 
 
+def filter_by_patterns(config, records):
+    include = {field: re.compile(pattern) for field, pattern in config.get("include_patterns", {}).items()}
+    exclude = {field: re.compile(pattern) for field, pattern in config.get("exclude_patterns", {}).items()}
+    return [
+        (row, source) for row, source in records
+        if all(regex.search(row[field] or "") for field, regex in include.items())
+        and not any(regex.search(row[field] or "") for field, regex in exclude.items())
+    ]
+
+
 def read_socrata(config, start, end):
     source = config["source_url"]
     date_field, id_field, oid_field = config["date_field"], config["id_field"], config["oid_field"]
@@ -206,7 +216,7 @@ def read_socrata(config, start, end):
         raise RuntimeError("Socrata row identifiers did not reconcile to the count")
     if int(socrata(source, **count_query)[0]["total"]) != count:
         raise RuntimeError("Socrata count changed during pagination")
-    return [(record, source) for record in records]
+    return filter_by_patterns(config, ((record, source) for record in records))
 
 
 def read_csv(config, start, end):
@@ -217,8 +227,6 @@ def read_csv(config, start, end):
     )
     expected = set(configured_fields(config))
     filters = config.get("filter_values", {})
-    include = {field: re.compile(pattern) for field, pattern in config.get("include_patterns", {}).items()}
-    exclude = {field: re.compile(pattern) for field, pattern in config.get("exclude_patterns", {}).items()}
     records = []
     for url in urls:
         with request(url) as response, io.TextIOWrapper(
@@ -228,12 +236,11 @@ def read_csv(config, start, end):
             missing = expected - set(reader.fieldnames or [])
             if missing:
                 raise RuntimeError(f"Official CSV is missing fields: {', '.join(sorted(missing))}")
-            records.extend(
+            scoped = (
                 (row, url) for row in reader
                 if all((row[field] or "").strip() in values for field, values in filters.items())
-                and all(regex.search(row[field] or "") for field, regex in include.items())
-                and not any(regex.search(row[field] or "") for field, regex in exclude.items())
             )
+            records.extend(filter_by_patterns(config, scoped))
     return records
 
 
