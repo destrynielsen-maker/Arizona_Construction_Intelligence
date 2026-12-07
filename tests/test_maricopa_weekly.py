@@ -55,6 +55,13 @@ class MaricopaWeeklyTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate official permit number"):
             parse_report(workbook_rows(self.title, HEADERS, self.first, self.first), self.published)
 
+    def test_report_title_allows_an_unpadded_day(self):
+        title = {"A": "PND Issued Permits Weekly 11/30/2026 - 12/6/2026"}
+        row = {**self.first, "D": "12/4/2026"}
+        records, start, end = parse_report(workbook_rows(title, HEADERS, row), date(2026, 12, 7))
+        self.assertEqual((start, end), (date(2026, 11, 30), date(2026, 12, 6)))
+        self.assertEqual(records[0]["issue_date"], "2026-12-04")
+
     def test_historical_archive_duplicates_do_not_mask_latest_issues(self):
         labels = {
             "November 30, 2026": ("6567",),

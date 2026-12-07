@@ -23,7 +23,7 @@ HEADERS = {
     "I": "No Units", "J": "Job Address", "M": "Job City", "Q": "Contractor Name",
 }
 LABEL = re.compile(r"Weekly Permit Activity Report ([A-Za-z]+ [0-9]{1,2}, [0-9]{4})", re.I)
-TITLE = re.compile(r"PND Issued Permits Weekly (\d{2}/\d{2}/\d{4})\s*[-–]\s*(\d{2}/\d{2}/\d{4})")
+TITLE = re.compile(r"PND Issued Permits Weekly (\d{1,2}/\d{1,2}/\d{4})\s*[-–]\s*(\d{1,2}/\d{1,2}/\d{4})")
 NUMBER = re.compile(r"(?:BLDR|B)[0-9]{7,11}")
 SINGLE_FAMILY = re.compile(r"\b(?:SFR|SFD|single[- ]family\s+(?:residence|dwelling|home))\b", re.I)
 EXCLUDED_WORK = re.compile(
