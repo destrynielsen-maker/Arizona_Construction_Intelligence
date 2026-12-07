@@ -343,7 +343,10 @@ def pull(config, start, end, civil_timezone):
     combined = {}
     for layer in config["layers"]:
         scope = {**config, **layer}
-        rows = pull_layer(scope, start, end, civil_timezone)
+        layer_timezone = civil_timezone
+        if "date_utc_offset_minutes" in layer or "date_timezone" in layer:
+            layer_timezone = source_timezone(layer)
+        rows = pull_layer(scope, start, end, layer_timezone)
         check_controls(scope, rows, start, end)
         if combined.keys() & rows.keys():
             raise RuntimeError(f"Duplicate official permit identity across {config['issuer']} layers")

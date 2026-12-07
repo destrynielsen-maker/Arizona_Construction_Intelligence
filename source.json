@@ -11,23 +11,49 @@
   "date_format": "epoch_ms",
   "date_timezone": "America/Phoenix",
   "date_utc_offset_minutes": -420,
-  "where": "SCOPE_CODE = 'COM NEW' AND PER_TYPE IN ('BLD','BLDS','S','SE','SME','SPE','SPM')",
-  "fields": {
-    "address": "STREET_FULL_NAME",
-    "project_name": "PERMIT_NAME",
-    "permit_type": "PER_TYPE_DESC",
-    "source_status": "PERMIT_STAT"
-  },
-  "scope": "City of Phoenix permits carrying the Commercial New scope code and an explicit issue date, limited to permit types that include structural work. Includes structural shells. Residential permits and trade-only records are outside this source configuration.",
-  "classification_fallback": "COMMERCIAL",
-  "excluded_ids": [
-    "26011272",
-    "260037-05"
+  "scope": "City of Phoenix structural Commercial New permits, including shells, from Planning Permit GIS and issued detached single-family custom and standard homes from SHAPE PHX GIS. Trade-only, accessory dwellings and residential alterations are outside this scope.",
+  "layers": [
+    {
+      "where": "SCOPE_CODE = 'COM NEW' AND PER_TYPE IN ('BLD','BLDS','S','SE','SME','SPE','SPM')",
+      "fields": {
+        "address": "STREET_FULL_NAME",
+        "project_name": "PERMIT_NAME",
+        "permit_type": "PER_TYPE_DESC",
+        "source_status": "PERMIT_STAT"
+      },
+      "classification_fallback": "COMMERCIAL",
+      "excluded_ids": [
+        "26011272",
+        "260037-05"
+      ],
+      "control": {
+        "id": "26011337",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "source_url": "https://mapportal.phoenix.gov/pds/rest/services/ShapePHX/ShapePHXPermitsPoints_DL/MapServer/0",
+      "attribution": "City of Phoenix SHAPE PHX Permits GIS",
+      "id_field": "PERMIT_NUMBER",
+      "date_field": "PERMIT_ISSUE_DATE",
+      "date_utc_offset_minutes": 0,
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "where": "STATUS = 'Issued' AND PERMIT_TYPE IN ('Construction and Trades Residential;Residential;Single Family;New Custom Home with or without accessory structures','Construction and Trades Residential;Residential;Single Family;New Standard Home from Standard Plan')",
+      "fields": {
+        "address": "ADDRESS",
+        "project_name": "PERMIT_NAME",
+        "description": "SCOPE",
+        "permit_type": "PERMIT_TYPE",
+        "source_status": "STATUS"
+      },
+      "classification_fallback": "SINGLE_FAMILY",
+      "control": {
+        "id": "CTR-102612083-S",
+        "date": "2026-12-02"
+      }
+    }
   ],
-  "control": {
-    "id": "26011337",
-    "date": "2026-12-02"
-  },
   "additional_sources": [
     {
       "state": "AZ",
