@@ -1,8 +1,37 @@
 {
   "schema_version": 1,
   "state": "AZ",
-  "generated_at": "2026-12-07T14:38:50+00:00",
+  "generated_at": "2026-12-07T21:33:45+00:00",
   "permits": [
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2607581",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2607581",
+      "permit_id": "BLDR2607581",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-06",
+      "issued_date": "2026-12-06",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "42764 W INDIANOLA AVE TONOPAH, AZ 85354",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH FRONT ENTRY 2-CAR GARAGE // COVERED PORCH, 4 BED, 2 BATH, COVERED PATIO/ / 200AMP SES // 2017 SF LIVABLE// 3,057 SF TOTAL UNDER ROOF",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 221449.08,
+      "units": 1,
+      "city": "TONOPAH",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
     {
       "key": "AZ:PHOENIX:26011365",
       "state": "AZ",
@@ -29,7 +58,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011365%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -58,7 +87,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-21324&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -87,7 +116,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-21254&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -116,7 +145,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-20680&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -145,7 +174,181 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-08579&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2608348",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2608348",
+      "permit_id": "BLDR2608348",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-03",
+      "issued_date": "2026-12-03",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "15643 W ONYX AVE WADDELL, AZ 85355",
+      "project_name": null,
+      "description": "SP20240058 SINGLE FAMILY RESIDENCE // PLAN 45.2124// ELEVATION T // MIRROR IMAGE // 4 BED, 3 BATH, 2 CAR-TANDEM GARAGE// OPT. RV GARAGE // 2123 SF LIVABLE// 3374 SF TOTAL UNDER ROOF // 6' HIGH 155 LF CMU FENCE // LOT 346",
+      "permit_type": "Production single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 243000.0,
+      "units": null,
+      "city": "WADDELL",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2607458",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2607458",
+      "permit_id": "BLDR2607458",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-03",
+      "issued_date": "2026-12-03",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "25216 W LOWDEN RD WITTMANN, AZ 85361",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH FRONT ENTRY 3-CAR GARAGE // COVERED PORCH, OPEN CONCEPT KITCHEN, AND GREAT ROOM, 4 BED, 2 BATH, COVERED PATIO // 200AMP SES // TOTAL ROOF 3,978 SF // LIVABLE 2,378 SF",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": "Gary Gerard Construction Inc",
+      "valuation": 288166.32,
+      "units": 1,
+      "city": "WITTMANN",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2606716",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2606716",
+      "permit_id": "BLDR2606716",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-03",
+      "issued_date": "2026-12-03",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "4124 E QUAIL TRACK DR CAVE CREEK, AZ 85331",
+      "project_name": null,
+      "description": "STP2500118// SINGLE-FAMILY RESIDENCE // PLAN 3602// ELEVATION E //COVERED PORCH & ENTRY//4-CAR GARAGE // 6 BED, 5 BATH // LIVEABLE 5,441 SF// 7,675 SF TOTAL //Quail Track - LOT 3",
+      "permit_type": "Production single-family residence",
+      "source_status": "Issued",
+      "contractor": "NEXSTAR HOMES, LLC",
+      "valuation": 555977.0,
+      "units": 1,
+      "city": "CAVE CREEK",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2606697",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2606697",
+      "permit_id": "BLDR2606697",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-03",
+      "issued_date": "2026-12-03",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "3513 N 334TH AVE TONOPAH, AZ 85354",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH SIDE ENTRY 2-CAR GARAGE // COVERED PORCH, KITCHEN, DINING AND FAMILY ROOM, 4 BED, 3 BATH, COVERED PATIO // 200AMP SES // 2,469 SF LIVABLE // 3,831 SF TOTAL",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 300000.0,
+      "units": 1,
+      "city": "TONOPAH",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2605985",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2605985",
+      "permit_id": "BLDR2605985",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-03",
+      "issued_date": "2026-12-03",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "37693 W MINNEZONA AVE TONOPAH, AZ 85354",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH FRONT ENTRY 2-CAR GARAGE // COVERED PORCH, OPEN CONCEPT KITCHEN AND GREAT ROOM, 4 BED, 2 BATH, COVERED PATIO // 200AMP SES // 2,345 SF LIVABLE // 3,293 SF",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": "Better Builderz LLC",
+      "valuation": 300000.0,
+      "units": 1,
+      "city": "TONOPAH",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2605934",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2605934",
+      "permit_id": "BLDR2605934",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-03",
+      "issued_date": "2026-12-03",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "31113 N 221ST AVE WITTMANN, AZ 85361",
+      "project_name": null,
+      "description": "CUSTOM SFR 1-STORY 1 BEDROOM, 2 BATHROOM // BLDR2607303 CONNEX BOX",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 90000.0,
+      "units": 1,
+      "city": "WITTMANN",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -174,7 +377,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0826-04553%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -203,7 +406,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0726-03787%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-07T14:38:50+00:00",
@@ -242,7 +445,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011337%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -271,7 +474,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011334%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -300,7 +503,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011331%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -329,7 +532,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011330%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -358,7 +561,239 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-14315&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2606603",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2606603",
+      "permit_id": "BLDR2606603",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-02",
+      "issued_date": "2026-12-02",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "24523 W MELANIE DR WITTMANN, AZ 85361",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH AN ATTACHED GARAGE // STUDIO WITH A CLOSET AND A FULL BATH // 400A SES",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 190372.32,
+      "units": 1,
+      "city": "WITTMANN",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2606306",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2606306",
+      "permit_id": "BLDR2606306",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-02",
+      "issued_date": "2026-12-02",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "27713 N 258TH AVE WITTMANN, AZ 85361",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH FRONT ENTRY 2-CAR AND 1-RV GARAGE // COVERED PORCH, KITCHEN, LIVING ROOM, AND DINING, 3 BED, 2 BATH, COVERED REAR PATIO // 200AMP SES // 3,538 SF",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": "Baker Design Group Inc",
+      "valuation": 300000.0,
+      "units": null,
+      "city": "WITTMANN",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2605874",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2605874",
+      "permit_id": "BLDR2605874",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-02",
+      "issued_date": "2026-12-02",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "14616 W ANDREA DR SURPRISE, AZ 85387",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH AN ATTACHED 2-CAR AND 2-RV GARAGE // COVERED PORCH, PORTE-COCHERE, OPEN CONCEPT KITCHEN, LIVING ROOM AND DINING, EXERCISE AND STORAGE ROOMS, 4 BED, 4 BATH, COVERED PATIO // 400AMP SES // 3,269 SF LIVABLE // 8,758 SF TOTAL",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 850000.0,
+      "units": 1,
+      "city": "SURPRISE",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2605401",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2605401",
+      "permit_id": "BLDR2605401",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-02",
+      "issued_date": "2026-12-02",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "3028 N HAWES RD MESA, AZ 85207",
+      "project_name": null,
+      "description": "SP20230088 // PRODUCTION SINGLE FAMILY RESIDENCE // PLAN 3065 // ELEVATION E // SIDE- & FRONT- ENTRY GARAGES // MIRROR IMAGE // 4 BED, 4 BA // 3684 LIVABLE SF, 8000 TOTAL SF // 6' HIGH 355’ LF CMU FENCE // 500 U/G PROPANE TANK // SUBPERMIT BLDR2605409 (SP20230118 PRODUCTION DETACHED RV GARAGE)",
+      "permit_type": "Production single-family residence",
+      "source_status": "Issued",
+      "contractor": "CRAFT DEVELOPMENT LLC",
+      "valuation": 550000.0,
+      "units": 1,
+      "city": "MESA",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2603170",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2603170",
+      "permit_id": "BLDR2603170",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-02",
+      "issued_date": "2026-12-02",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "3016 N 90TH ST MESA, AZ 85207",
+      "project_name": null,
+      "description": "CUSTOM SINGLE-FAMILY RESIDENCE // COVERED PORCH, OPEN CONCEPT KITCHEN, LIVING ROOM, AND DINING, MEDIA ROOM, OFFICE, 3 BED, 2.5 BATH, COVERED PATIO // 400AMP SES, 500 GAL PROPANE TANK // 170 LF RETAINING WALL // 2,895 SF LIVABLE // 3,530 SF TOTAL // PT SLAB // REFER TO BLDR2603749",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": "CRAFT DEVELOPMENT LLC",
+      "valuation": 400000.0,
+      "units": 1,
+      "city": "MESA",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2602252",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2602252",
+      "permit_id": "BLDR2602252",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-02",
+      "issued_date": "2026-12-02",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "2513 N 419TH AVE TONOPAH, AZ 85354",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH FRONT ENTRY 2-CAR GARAGE // COVERED ENTRY, OPEN CONCEPT KITCHEN, LIVING ROOM AND DINING, 4 BED, 3 BATH, COVERED PATIO // 200AMP SES // 2,059 SF LIVABLE // 2,869 SF TOTAL (SFHA)",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 395000.0,
+      "units": 1,
+      "city": "TONOPAH",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2510267",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2510267",
+      "permit_id": "BLDR2510267",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-02",
+      "issued_date": "2026-12-02",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "12930 S 192ND AVE BUCKEYE, AZ 85326",
+      "project_name": null,
+      "description": "40'Wx70'Lx23'H CUSTOM SINGLE-FAMILY RESIDENCE - BARNDOMINIUM // 1-BDRM, 1-BA, 2-CAR GARAGE // 400A SES",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": "S P Young Construction LLC",
+      "valuation": 500000.0,
+      "units": 1,
+      "city": "BUCKEYE",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:B202112513",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "B202112513",
+      "permit_id": "B202112513",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-02",
+      "issued_date": "2026-12-02",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "30304 N 174th ST Rio Verde, AZ 85263",
+      "project_name": null,
+      "description": "2-STORY CUSTOM SINGLE FAMILY RESIDENCE WITH FRONT ENTRY RV GARAGE // 2 BED, 2 BATH, COVERED PORCH, COVERED PATIO, 2 HOBBY ROOMS // 200AMP SES // 6,912 SF// 330 LFT 4 FTHT PIPE & CMU COLUMN FENCE & 2500 GAL WATER TANK",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 464482.72,
+      "units": 1,
+      "city": "Rio Verde",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -387,7 +822,123 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011314%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2607146",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2607146",
+      "permit_id": "BLDR2607146",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-01",
+      "issued_date": "2026-12-01",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "6704 N 171ST LN WADDELL, AZ 85355",
+      "project_name": null,
+      "description": "STP2600051 SINGLE FAMILY RESIDENCE // PLAN 5039 // ELEVATION F // NO OPTIONS // MIRROR IMAGE // 6 BED, 4.5 BATH // SIDE FACING 4 CAR GARAGE // 7,302 SF FOOTPRINT 5,039 SF LIVABLE // 643 LF 6' HIGH CMU FENCE //",
+      "permit_type": "Production single-family residence",
+      "source_status": "Issued",
+      "contractor": "NEXSTAR HOMES, LLC",
+      "valuation": 445001.83,
+      "units": null,
+      "city": "WADDELL",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2606742",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2606742",
+      "permit_id": "BLDR2606742",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-01",
+      "issued_date": "2026-12-01",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "5425 N 383RD AVE TONOPAH, AZ 85354",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH FRONT ENTRY 2-CAR GARAGE // COVERED PORCH, OPEN CONCEPT KITCHEN, DINING AND LIVING ROOM, 4 BED, 2.5 BATH, COVERED PATIO // 200AMP SES // 3,407 SF",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": "Advanced Development Resources LLC",
+      "valuation": 246803.08,
+      "units": 1,
+      "city": "TONOPAH",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2606381",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2606381",
+      "permit_id": "BLDR2606381",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-01",
+      "issued_date": "2026-12-01",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "55919 N VULTURE MINE RD WICKENBURG, AZ 85390",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH FRONT ENTRY GARAGE // COVERED PORCH, KITCHEN, LIVING ROOM, AND DINING, 3 BED, 2 BATH, COVERED PATIO // 200AMP SES // 2,252 SF LIVABLE // 3,852 SF",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": "L & M Construction",
+      "valuation": 300000.0,
+      "units": 1,
+      "city": "WICKENBURG",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2600164",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2600164",
+      "permit_id": "BLDR2600164",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-01",
+      "issued_date": "2026-12-01",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "40933 N 10TH ST PHOENIX, AZ 85086",
+      "project_name": null,
+      "description": "MODULAR CUSTOM SINGLE-FAMILY RESIDENCE // OPEN CONCEPT KITCHEN, GREAT ROOM, AND DINING, 7 BED, 7 BATH // ATTACHED 2-CAR GARAGE AND HALLWAY, COVERED PORCH, COVERED PATIO // 200AMP SES // 4,311 SF",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 63000.0,
+      "units": null,
+      "city": "PHOENIX",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -416,7 +967,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011304%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -445,7 +996,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011303%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -474,7 +1025,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011302%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -503,7 +1054,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011300%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -532,7 +1083,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011299%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -561,7 +1112,210 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18283&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2608249",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2608249",
+      "permit_id": "BLDR2608249",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-11-30",
+      "issued_date": "2026-11-30",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "19130 W RANCHO DR LITCHFIELD PARK, AZ 85340",
+      "project_name": null,
+      "description": "STP2500087 SINGLE FAMILY RESIDENCE // PLAN 4069 // ELEVATION A// MIRROR IMAGE // 4 BED,2 BATH, 2 CAR GARAGE // 1809 SF LIVABLE// 2381 SF TOTAL UNDER ROOF // 6' HIGH 220 LF CMU FENCE // LOT 61",
+      "permit_type": "Production single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 147683.44,
+      "units": null,
+      "city": "LITCHFIELD PARK",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2608248",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2608248",
+      "permit_id": "BLDR2608248",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-11-30",
+      "issued_date": "2026-11-30",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "19136 W RANCHO DR LITCHFIELD PARK, AZ 85340",
+      "project_name": null,
+      "description": "STP2500003 SINGLE FAMILY RESIDENCE// PLAN 3580 // ELEVATION M // 4 BED, 3 BATH, 2 CAR GARAGE // NEXT GEN SUITE// 2105 SF LIVABLE// 2656 SF TOTAL UNDER ROOF // 6' HIGH 237 LF CMU FENCE // LOT 60",
+      "permit_type": "Production single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 175411.0,
+      "units": null,
+      "city": "LITCHFIELD PARK",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2608237",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2608237",
+      "permit_id": "BLDR2608237",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-11-30",
+      "issued_date": "2026-11-30",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "15720 W DEANNE DR WADDELL, AZ 85355",
+      "project_name": null,
+      "description": "STP2500061 // PRODUCTION SINGLE FAMILY RESIDENCE // PLAN 40.2219// ELEVATION D // FRONT-ENTRY GARAGE // NO OPTIONS // MIRROR IMAGE // 4 BED, 3 BA // 2222 LIVABLE SF, 3101 TOTAL SF // 6' HIGH 87’ LF CMU FENCE // LOT 257",
+      "permit_type": "Production single-family residence",
+      "source_status": "Issued",
+      "contractor": "ASHTON WOODS ARIZONA LLC",
+      "valuation": 235000.0,
+      "units": null,
+      "city": "WADDELL",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2608213",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2608213",
+      "permit_id": "BLDR2608213",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-11-30",
+      "issued_date": "2026-11-30",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "29636 N JUVENTINO WAY RIO VERDE, AZ 85263",
+      "project_name": null,
+      "description": "SP20220196 SINGLE FAMILY RESIDENCE // PLAN 5565 // ELEVATION F // 250 GALLON PROPANE TANK, EXTENDED COVERED PATIO // 3 BED, 3.5 BATH // FRONT FACING 3 CAR GARAGE // 3,964 SF FOOTPRINT 2,644 SF LIVABLE // LOT 1171",
+      "permit_type": "Production single-family residence",
+      "source_status": "Issued",
+      "contractor": "SHALC GC",
+      "valuation": 802000.0,
+      "units": null,
+      "city": "RIO VERDE",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2603759",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2603759",
+      "permit_id": "BLDR2603759",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-11-30",
+      "issued_date": "2026-11-30",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "34457 W PAPAGO ST TONOPAH, AZ 85354",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE WITH FRONT ENTRY 2-CAR GARAGE // COVERED ENTRY, OPEN CONCEPT KITCHEN, LIVING AND DINING, 4 BED, 2 BATH, COVERED PATIO // 200AMP SES // 2,416 SF",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": "GARDEA'S CONSTRUCTION LLC",
+      "valuation": 175000.0,
+      "units": 1,
+      "city": "TONOPAH",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2603451",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2603451",
+      "permit_id": "BLDR2603451",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-11-30",
+      "issued_date": "2026-11-30",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "33206 W SIESTA WAY TONOPAH, AZ 85354",
+      "project_name": null,
+      "description": "CUSTOM SINGLE FAMILY RESIDENCE // COVERED PORCH, OPEN CONCEPT KITCHEN AND LIVING ROOM, 4 BED, 3 BATH // 400AMP SES // 1,480 SF LIVABLE // 1,941 SF TOTAL // WITH CHAIN-LINK FENCE // SUB-PERMIT BLDR2606561",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 228548.2,
+      "units": 1,
+      "city": "TONOPAH",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
+      "revisions": []
+    },
+    {
+      "key": "AZ:MARICOPA COUNTY:BLDR2404318",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "issuer": "Maricopa County",
+      "permit_number": "BLDR2404318",
+      "permit_id": "BLDR2404318",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-11-30",
+      "issued_date": "2026-11-30",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "23512 W LA MIRADA DR BUCKEYE, AZ 85326",
+      "project_name": null,
+      "description": "CUSTOM 4BD 3BA SINGLE FAMILY RESIDENCE / 400AMP SES",
+      "permit_type": "New Construction single-family residence",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": 250000.0,
+      "units": 1,
+      "city": "BUCKEYE",
+      "county": "Maricopa",
+      "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
+      "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
+      "first_observed_at": "2026-12-07T21:33:45+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -590,7 +1344,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-20102&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -619,7 +1373,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-20101&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -648,7 +1402,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -677,7 +1431,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -706,7 +1460,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -735,7 +1489,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -764,7 +1518,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -793,7 +1547,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -822,7 +1576,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -851,7 +1605,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -880,7 +1634,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -909,7 +1663,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-1026-06076%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -938,7 +1692,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0326-00301%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -967,7 +1721,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-20687&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -996,7 +1750,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1025,7 +1779,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1054,7 +1808,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1083,7 +1837,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-19963&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1112,7 +1866,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1141,7 +1895,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1170,7 +1924,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1199,7 +1953,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1228,7 +1982,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1257,7 +2011,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011250%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1634,7 +2388,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT19-13908&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1779,7 +2533,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011193%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1953,7 +2707,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011188%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -1982,7 +2736,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011179%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2011,7 +2765,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011178%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2040,7 +2794,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-11786&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2359,7 +3113,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011170%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2388,7 +3142,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011168%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2417,7 +3171,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-19931&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2446,7 +3200,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011146%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2475,7 +3229,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-19412&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2504,7 +3258,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18584&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2533,7 +3287,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-08157&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2562,7 +3316,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-08156&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2591,7 +3345,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT25-18248&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2620,7 +3374,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01340%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2649,7 +3403,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01339%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2678,7 +3432,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01338%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2707,7 +3461,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01337%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2736,7 +3490,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01336%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2765,7 +3519,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01335%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2794,7 +3548,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01334%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2823,7 +3577,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01333%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2852,7 +3606,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01332%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2881,7 +3635,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01331%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2910,7 +3664,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01330%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2939,7 +3693,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16951&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2968,7 +3722,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-15621&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -2997,7 +3751,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01327%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3026,7 +3780,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011085%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3055,7 +3809,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011084%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3084,7 +3838,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011074%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3113,7 +3867,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011073%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3142,7 +3896,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011051%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3171,7 +3925,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0726-01143%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3200,7 +3954,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0525-01035%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3229,7 +3983,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011032%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3258,7 +4012,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18919&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3287,7 +4041,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18350&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3316,7 +4070,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18349&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3345,7 +4099,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0526-00667%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3374,7 +4128,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011024%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3403,7 +4157,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011023%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3432,7 +4186,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726011016%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3461,7 +4215,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18458&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3490,7 +4244,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010990%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3519,7 +4273,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-19081&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3548,7 +4302,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18353&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3577,7 +4331,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18348&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3606,7 +4360,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010953%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3635,7 +4389,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010948%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3664,7 +4418,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010947%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3693,7 +4447,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010937%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3722,7 +4476,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010919%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3751,7 +4505,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010901%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3780,7 +4534,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18352&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3809,7 +4563,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010891%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3838,7 +4592,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010867%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3867,7 +4621,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010864%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3896,7 +4650,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010860%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3925,7 +4679,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18153&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3954,7 +4708,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010845%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -3983,7 +4737,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010829%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4012,7 +4766,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010799%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4041,7 +4795,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-17867&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4070,7 +4824,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-17288&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4099,7 +4853,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-17281&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4128,7 +4882,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-10072&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4157,7 +4911,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010786%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4186,7 +4940,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010758%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4215,7 +4969,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010743%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4244,7 +4998,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010742%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4273,7 +5027,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010739%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4302,7 +5056,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010738%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4331,7 +5085,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010737%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4360,7 +5114,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010736%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4389,7 +5143,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010733%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4418,7 +5172,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-14938&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4447,7 +5201,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0826-04586%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4476,7 +5230,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0626-03525%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4505,7 +5259,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16907&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4534,7 +5288,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16322&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4563,7 +5317,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010679%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4592,7 +5346,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT25-15591&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4621,7 +5375,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010670%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4650,7 +5404,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT24-21543&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4679,7 +5433,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010638%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4708,7 +5462,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-10492&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4737,7 +5491,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010613%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4766,7 +5520,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16910&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4795,7 +5549,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16320&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4824,7 +5578,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16316&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4853,7 +5607,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0626-03447%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4882,7 +5636,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010576%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4911,7 +5665,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0426-02157%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4940,7 +5694,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010526%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4969,7 +5723,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010525%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -4998,7 +5752,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16318&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5027,7 +5781,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-05119&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5056,7 +5810,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010508%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5085,7 +5839,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010507%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5114,7 +5868,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010506%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5143,7 +5897,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010482%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5172,7 +5926,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010411%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5201,7 +5955,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010410%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5230,7 +5984,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0425-00833%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5259,7 +6013,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010386%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5288,7 +6042,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16308&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5317,7 +6071,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16310&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5346,7 +6100,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-15872&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5375,7 +6129,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-15865&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5404,7 +6158,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-13076&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5433,7 +6187,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010317%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5462,7 +6216,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010313%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5491,7 +6245,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-13073&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5520,7 +6274,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0226-00263%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5549,7 +6303,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010272%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5578,7 +6332,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010267%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5607,7 +6361,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010265%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5636,7 +6390,7 @@
       "source_name": "City of Phoenix Planning and Development",
       "source_url": "https://maps.phoenix.gov/pub/rest/services/Public/Planning_Permit/MapServer/1/query?f=pjson&where=PER_NUM+%3D+%2726010264%27&outFields=OBJECTID%2CPERMIT_NAME%2CPERMIT_STAT%2CPER_ISSUE_DATE%2CPER_NUM%2CPER_TYPE_DESC%2CSTREET_FULL_NAME&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:35+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5665,7 +6419,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-15626&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
@@ -5694,7 +6448,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-15569&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-07T14:38:50+00:00",
+      "last_observed_at": "2026-12-07T21:33:45+00:00",
       "revisions": []
     },
     {
