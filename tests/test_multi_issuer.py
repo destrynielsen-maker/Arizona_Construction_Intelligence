@@ -9,6 +9,33 @@ import collect
 
 
 class MultiIssuerTests(unittest.TestCase):
+    @patch("collect.read_arcgis")
+    def test_phoenix_scopes_keep_each_layers_official_issue_day(self, read):
+        config_path = Path(__file__).resolve().parents[1] / "source.json"
+        phoenix = collect.load_json(config_path, {})
+        residential = phoenix["layers"][1]
+        read.side_effect = [
+            [({
+                "PER_NUM": "26011337", "PER_ISSUE_DATE": 1796194800000,
+                "STREET_FULL_NAME": None, "PERMIT_NAME": "Commercial building",
+                "PER_TYPE_DESC": "New Commercial", "PERMIT_STAT": "Issued",
+            }, phoenix["source_url"])],
+            [({
+                "PERMIT_NUMBER": "CTR-102612083-S", "PERMIT_ISSUE_DATE": 1796169600000,
+                "ADDRESS": None, "PERMIT_NAME": "Standard residence",
+                "SCOPE": "Single Family Residence", "PERMIT_TYPE": "New Standard Home",
+                "STATUS": "Issued",
+            }, residential["source_url"])],
+        ]
+
+        issue_day = date(2026, 12, 2)
+        rows = collect.pull(phoenix, issue_day, issue_day, collect.source_timezone(phoenix))
+        home = rows["AZ:PHOENIX:CTR-102612083-S"]
+        self.assertEqual(home["issue_date"], "2026-12-02")
+        self.assertEqual(home["classification"], "SINGLE_FAMILY")
+        self.assertTrue(home["source_url"].startswith(residential["source_url"]))
+        self.assertEqual(rows["AZ:PHOENIX:26011337"]["issue_date"], "2026-12-02")
+
     @patch("collect.pull_layer")
     def test_tucson_scopes_reconcile_controls_and_reject_shared_ids(self, layer):
         config_path = Path(__file__).resolve().parents[1] / "source.json"
