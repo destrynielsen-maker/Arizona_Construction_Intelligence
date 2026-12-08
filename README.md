@@ -10,6 +10,8 @@ Tempe coverage includes permits currently marked Issued for new detached homes a
 
 Peoria coverage includes City-issued new detached standard and custom homes. The City GIS issue date uses Arizona civil time, and the collector verifies the work class, jobsite and work description. [Peoria source](https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3)
 
+Scottsdale coverage includes one-unit new custom, standard, and attached single-family homes from the legacy eServices issued report. The issue date, work class, and jobsite must match the public permit detail, which must show an active or final status. This is partial city coverage because projects managed in the separate Scottsdale SPUR portal fall outside the export. [Legacy report](https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Reports) · [Dec. 4 attached-home example](https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324479) · [City portal coverage](https://www.scottsdaleaz.gov/planning-development/planning-and-permitting-portal)
+
 - [Dashboard](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/data/permits.csv)
