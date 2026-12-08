@@ -16,6 +16,7 @@ from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
 from maricopa_weekly import read_weekly_reports
+from scottsdale_issued import read_issued_homes
 
 
 USER_AGENT = "Construction Intelligence public building permit collector"
@@ -46,8 +47,8 @@ HEALTH_FIELDS = (
 )
 
 
-def request(url):
-    return urlopen(Request(url, headers={"User-Agent": USER_AGENT}), timeout=45)
+def request(url, data=None):
+    return urlopen(Request(url, data=data, headers={"User-Agent": USER_AGENT}), timeout=45)
 
 
 def write_text(path, value):
@@ -319,8 +320,11 @@ def normalize(config, source, row, issued):
 
 def pull_layer(config, start, end, civil_timezone):
     readers = {"arcgis": read_arcgis, "csv": read_csv, "socrata": read_socrata}
-    loader = readers[config["adapter"]]
-    return normalize_rows(config, loader(config, start, end), start, end, civil_timezone)
+    if config["adapter"] == "scottsdale_issued_csv":
+        records = read_issued_homes(config, request, start, end)
+    else:
+        records = readers[config["adapter"]](config, start, end)
+    return normalize_rows(config, records, start, end, civil_timezone)
 
 
 def normalize_rows(config, records, start, end, civil_timezone):

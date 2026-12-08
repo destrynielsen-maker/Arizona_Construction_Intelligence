@@ -282,6 +282,40 @@
         "date": "2026-12-03"
       },
       "excluded_ids": ["2603657", "2603661", "2502310", "2603012"]
+    },
+    {
+      "state": "AZ",
+      "issuer": "Scottsdale",
+      "city": "Scottsdale",
+      "county": "Maricopa",
+      "attribution": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
+      "attribution_url": "https://www.scottsdaleaz.gov/planning-development/planning-and-permitting-portal",
+      "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Reports",
+      "report_download_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/DownloadCSVReport",
+      "permit_detail_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/{permit}",
+      "adapter": "scottsdale_issued_csv",
+      "id_field": "Permit",
+      "date_field": "IssueDate",
+      "date_format": "iso",
+      "date_utc_offset_minutes": -420,
+      "window_days": 45,
+      "freshness_days": 21,
+      "fields": {
+        "address": "Address",
+        "project_name": "Subdivision",
+        "permit_type": "PermitType",
+        "source_status": "Status",
+        "contractor": "Builder",
+        "valuation": "Valuation",
+        "units": "Units"
+      },
+      "classification_fallback": "SINGLE_FAMILY",
+      "scope": "Partial Scottsdale coverage. The City legacy eServices export covers new one-unit custom, standard and attached single-family homes with a matching official issue date, work class and address and an active or final public record. Projects initiated in the separate Scottsdale SPUR portal are outside this source. Pending records, accessory structures, guest houses and alterations are excluded.",
+      "control": {
+        "id": "324479",
+        "date": "2026-12-04"
+      },
+      "excluded_ids": ["324427", "324466", "324470", "324474"]
     }
   ]
 }
