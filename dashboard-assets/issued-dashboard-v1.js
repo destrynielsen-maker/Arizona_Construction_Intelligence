@@ -44,6 +44,10 @@
     if (!url) return null;
     if (record.issuer === 'Maricopa County' && ['maricopa.gov', 'www.maricopa.gov'].includes(url.hostname)
       && /^\/ArchiveCenter\/ViewFile\/Item\/\d+$/i.test(url.pathname)) return url.href;
+    if (record.issuer === 'Scottsdale' && /^\d+$/.test(record.permit_number)
+      && url.href === `https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/${record.permit_number}`) {
+      return url.href;
+    }
 
     // Civic Access links identify an individual permit by its official detail UUID.
     if (/^#\/permit\/[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}\/?$/i.test(url.hash)) return url.href;
