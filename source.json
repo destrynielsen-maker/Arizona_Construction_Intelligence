@@ -203,6 +203,54 @@
         "BLDR2607708",
         "BLDR2608047"
       ]
+    },
+    {
+      "state": "AZ",
+      "issuer": "Tempe",
+      "city": "Tempe",
+      "county": "Maricopa",
+      "attribution": "City of Tempe Building Safety, Building Permits GIS",
+      "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0",
+      "adapter": "arcgis",
+      "oid_field": "OBJECTID",
+      "id_field": "PermitNum",
+      "date_field": "IssuedDateDtm",
+      "date_format": "epoch_ms",
+      "date_utc_offset_minutes": 0,
+      "window_days": 190,
+      "freshness_days": 21,
+      "page_size": 100,
+      "fields": {
+        "address": "OriginalAddress1",
+        "project_name": "ProjectName",
+        "description": "Description",
+        "permit_type": "PermitClass",
+        "source_status": "StatusCurrent",
+        "contractor": "ContractorCompanyName",
+        "valuation": "EstProjectCost",
+        "units": "HousingUnits"
+      },
+      "scope": "City of Tempe records currently marked Issued for new detached single-family homes and new primary commercial or industrial buildings, including structural shells. Original worksite city must be Tempe. The city layer may omit completed permits and other structural categories. The latest qualifying issue date is reported separately from collection success.",
+      "layers": [
+        {
+          "where": "PermitType = 'Building,Permit,Permit,NA' AND Type = 'New Single Family Residential' AND PermitClass = '101 New - Single Family Detached' AND HousingUnits = 1 AND StatusCurrent = 'Issued' AND VoidDate IS NULL AND OriginalCity = 'TEMPE' AND OriginalAddress1 IS NOT NULL AND UPPER(Description) LIKE 'NEW SINGLE FAMILY RESIDENCE%'",
+          "classification_fallback": "SINGLE_FAMILY",
+          "control": {
+            "id": "BP260691",
+            "date": "2026-08-18"
+          },
+          "excluded_ids": ["BP260707", "BP261378"]
+        },
+        {
+          "where": "PermitType = 'Building,Permit,Permit,NA' AND Type = 'New Commercial' AND PermitClass IN ('320 - Industrial or Warehouse', '330 - Commercial Buildings') AND StatusCurrent = 'Issued' AND VoidDate IS NULL AND OriginalCity = 'TEMPE' AND OriginalAddress1 IS NOT NULL AND (UPPER(Description) LIKE 'NEW %' OR UPPER(Description) LIKE 'CONSTRUCT NEW %') AND UPPER(Description) NOT LIKE '%FOUNDATION ONLY%' AND UPPER(Description) NOT LIKE '%SHADE STRUCTURE%' AND UPPER(Description) NOT LIKE '%TENANT IMPROVEMENT%'",
+          "classification_fallback": "COMMERCIAL",
+          "control": {
+            "id": "BP261643",
+            "date": "2026-11-02"
+          },
+          "excluded_ids": ["BP242427", "BP260681", "BP260694"]
+        }
+      ]
     }
   ]
 }

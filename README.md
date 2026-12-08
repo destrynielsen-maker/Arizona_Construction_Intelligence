@@ -6,6 +6,8 @@ Tucson coverage includes verified commercial buildings, single-family homes and 
 
 Mesa coverage includes detached new single-family homes and a narrow set of new commercial office and warehouse buildings with official issue dates. Detached homes match the Residential Permit record type, detached single-family work type, and new-residential flag. Commercial descriptions must establish the full new primary building or structural shell. Foundation-only work, accessory structures, tenant improvements and other commercial uses are excluded. [Mesa source](https://data.mesaaz.gov/Development-Services/Building-Permits-Commercial-Residential-and-Signs-/m2kk-w2hz)
 
+Tempe coverage includes permits currently marked Issued for new detached homes and primary commercial and industrial buildings, including structural shells. The city GIS publishes the issue day as midnight UTC. The collector requires a Tempe jobsite and reports the date of the latest qualifying issue separately from the refresh time. Completed permits and other work classes may fall outside the city layer's published scope. [Tempe source](https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0)
+
 - [Dashboard](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/data/permits.csv)
