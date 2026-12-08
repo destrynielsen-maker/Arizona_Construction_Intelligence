@@ -251,6 +251,37 @@
           "excluded_ids": ["BP242427", "BP260681", "BP260694"]
         }
       ]
+    },
+    {
+      "state": "AZ",
+      "issuer": "Peoria",
+      "city": "Peoria",
+      "attribution": "City of Peoria Development Services, Building Permits GIS",
+      "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3",
+      "adapter": "arcgis",
+      "oid_field": "OBJECTID",
+      "id_field": "Permit_Number",
+      "date_field": "IssDate",
+      "date_format": "epoch_ms",
+      "date_utc_offset_minutes": -420,
+      "page_size": 25,
+      "window_days": 60,
+      "freshness_days": 21,
+      "where": "B1_PER_GROUP = 'Building' AND Permit_Type = 'Residential' AND Project_Status = 'Permit Issued' AND Withdrawn IS NULL AND SITUS_CITY = 'PEORIA' AND Project_Address IS NOT NULL AND ((B1_PER_SUB_TYPE = 'New Residential' AND (UPPER(Project_Description) LIKE '%SF RES%' OR UPPER(Project_Description) LIKE '%SF-RES%' OR UPPER(Project_Description) LIKE '% S.F.%' OR UPPER(Project_Description) LIKE '% SFR%' OR UPPER(Project_Description) LIKE '%SINGLE FAMILY%')) OR (B1_PER_SUB_TYPE = 'New Custom' AND (UPPER(Project_Description) LIKE '%NEW CUSTOM HOME%' OR UPPER(Project_Description) LIKE '%NEW SINGLE FAMILY%' OR UPPER(Project_Description) LIKE '%NEW SINGLE-FAMILY%'))) AND UPPER(Project_Description) NOT LIKE '%ADU%' AND UPPER(Project_Description) NOT LIKE '%ACCESSORY DWELLING%' AND UPPER(Project_Description) NOT LIKE '%TWO-FAM%' AND UPPER(Project_Description) NOT LIKE '%TWO FAMILY%' AND UPPER(Project_Description) NOT LIKE '%DUPLEX%' AND UPPER(Project_Description) NOT LIKE '%TOWNHOME%' AND UPPER(Project_Description) NOT LIKE '%TOWNHOUSE%' AND UPPER(Project_Description) NOT LIKE '%MODEL HOME%' AND UPPER(Project_Description) NOT LIKE '%FOUNDATION ONLY%'",
+      "fields": {
+        "address": "Project_Address",
+        "project_name": "Project_Name",
+        "description": "Project_Description",
+        "permit_type": "B1_PER_SUB_TYPE",
+        "source_status": "Project_Status"
+      },
+      "classification_fallback": "SINGLE_FAMILY",
+      "scope": "City of Peoria permitted standard and custom new detached single-family residences with a documented Peoria jobsite and an official issue date. Scope requires a matching City work class and explicit home description and excludes accessory, model, multifamily and partial work. This scope covers records currently marked Permit Issued.",
+      "control": {
+        "id": "2603855",
+        "date": "2026-12-03"
+      },
+      "excluded_ids": ["2603657", "2603661", "2502310", "2603012"]
     }
   ]
 }

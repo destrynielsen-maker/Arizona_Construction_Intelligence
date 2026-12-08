@@ -8,6 +8,8 @@ Mesa coverage includes detached new single-family homes and a narrow set of new 
 
 Tempe coverage includes permits currently marked Issued for new detached homes and primary commercial and industrial buildings, including structural shells. The city GIS publishes the issue day as midnight UTC. The collector requires a Tempe jobsite and reports the date of the latest qualifying issue separately from the refresh time. Completed permits and other work classes may fall outside the city layer's published scope. [Tempe source](https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0)
 
+Peoria coverage includes City-issued new detached standard and custom homes. The City GIS issue date uses Arizona civil time, and the collector verifies the work class, jobsite and work description. [Peoria source](https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3)
+
 - [Dashboard](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Arizona_Construction_Intelligence/data/permits.csv)
