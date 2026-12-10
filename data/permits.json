@@ -1,8 +1,37 @@
 {
   "schema_version": 1,
   "state": "AZ",
-  "generated_at": "2026-12-09T22:40:24+00:00",
+  "generated_at": "2026-12-10T14:42:42+00:00",
   "permits": [
+    {
+      "key": "AZ:SCOTTSDALE:324489",
+      "state": "AZ",
+      "jurisdiction": "Scottsdale",
+      "issuer": "Scottsdale",
+      "permit_number": "324489",
+      "permit_id": "324489",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-09",
+      "issued_date": "2026-12-09",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "10410 N COZY LN",
+      "project_name": "THE PRESERVE AT COZY ESTATES",
+      "description": null,
+      "permit_type": "SFR-CUSTOM IN SUBDIVISION",
+      "source_status": "ACTIVE",
+      "contractor": "CHECK SIX PROPERTIES LLC",
+      "valuation": 926826.03,
+      "units": 1,
+      "city": "Scottsdale",
+      "county": "Maricopa",
+      "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
+      "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324489",
+      "first_observed_at": "2026-12-10T14:42:42+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
+      "revisions": []
+    },
     {
       "key": "AZ:PEORIA:2603380",
       "state": "AZ",
@@ -29,7 +58,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603380%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-09T22:40:24+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -290,7 +319,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272604010%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-09T14:41:41+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -319,7 +348,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603977%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-09T14:41:41+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -348,7 +377,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603976%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-09T14:41:41+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -377,7 +406,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-21441&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-09T22:40:24+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -406,7 +435,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-20689&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-09T22:40:24+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -435,7 +464,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0926-05084%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-08T14:39:11+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -667,7 +696,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-21432&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-08T22:38:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -696,7 +725,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-21430&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-08T22:38:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -725,7 +754,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-21335&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-08T22:38:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -754,7 +783,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-11853&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-08T22:38:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -783,7 +812,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-11850&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-08T22:38:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -812,7 +841,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-11809&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-08T22:38:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -841,7 +870,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -870,7 +899,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324480",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -899,7 +928,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324479",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -928,7 +957,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324478",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1073,7 +1102,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324473",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1392,7 +1421,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603950%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1421,7 +1450,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603949%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1450,7 +1479,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603855%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1479,7 +1508,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603853%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1508,7 +1537,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-21324&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1537,7 +1566,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-21254&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1566,7 +1595,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-20680&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1595,7 +1624,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-08579&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1624,7 +1653,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1653,7 +1682,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1682,7 +1711,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1711,7 +1740,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1740,7 +1769,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1769,7 +1798,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1798,7 +1827,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0826-04553%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -1827,7 +1856,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0726-03787%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-07T14:38:50+00:00",
@@ -2272,7 +2301,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603451%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2301,7 +2330,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-14315&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2330,7 +2359,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2359,7 +2388,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2388,7 +2417,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2417,7 +2446,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2446,7 +2475,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2475,7 +2504,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2504,7 +2533,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2533,7 +2562,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2649,7 +2678,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603906%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2678,7 +2707,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2707,7 +2736,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2736,7 +2765,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -2765,7 +2794,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3200,7 +3229,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18283&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3229,7 +3258,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3258,7 +3287,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3287,7 +3316,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3316,7 +3345,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3345,7 +3374,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3374,7 +3403,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3403,7 +3432,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6568",
       "first_observed_at": "2026-12-07T21:33:45+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3577,7 +3606,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603843%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3606,7 +3635,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603842%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3635,7 +3664,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603841%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3664,7 +3693,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603840%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3693,7 +3722,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603790%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3722,7 +3751,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603785%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3751,7 +3780,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-20102&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3780,7 +3809,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-20101&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3809,7 +3838,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3838,7 +3867,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3867,7 +3896,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3896,7 +3925,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3925,7 +3954,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3954,7 +3983,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -3983,7 +4012,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4012,7 +4041,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4041,7 +4070,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4070,7 +4099,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-1026-06076%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4099,7 +4128,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0326-00301%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4389,7 +4418,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-20687&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4418,7 +4447,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4447,7 +4476,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4476,7 +4505,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4650,7 +4679,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603564%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4679,7 +4708,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-19963&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4708,7 +4737,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4737,7 +4766,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4766,7 +4795,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4795,7 +4824,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -4824,7 +4853,7 @@
       "source_name": "Maricopa County Planning & Development, Weekly Issued Permit Activity (unofficial copy)",
       "source_url": "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6567",
       "first_observed_at": "2026-12-06T20:13:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -5752,7 +5781,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603846%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -6274,7 +6303,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603828%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -6303,7 +6332,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272602513%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -6332,7 +6361,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT19-13908&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -7173,7 +7202,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603734%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -7202,7 +7231,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603733%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -7231,7 +7260,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272600541%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -7260,7 +7289,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-11786&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -7579,7 +7608,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324459",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -7840,7 +7869,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-19931&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -7869,7 +7898,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324455",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -7985,7 +8014,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603742%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8014,7 +8043,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603660%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8043,7 +8072,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603656%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8072,7 +8101,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603655%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8101,7 +8130,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603652%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8130,7 +8159,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603651%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8159,7 +8188,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603649%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8188,7 +8217,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603648%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8217,7 +8246,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603378%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8246,7 +8275,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272602922%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8304,7 +8333,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324454",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8333,7 +8362,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324453",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8362,7 +8391,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324452",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8449,7 +8478,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603654%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8478,7 +8507,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603450%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8507,7 +8536,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603449%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8536,7 +8565,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603448%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8565,7 +8594,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603288%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8594,7 +8623,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-19412&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8623,7 +8652,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18584&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8652,7 +8681,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-08157&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8681,7 +8710,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-08156&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-06T00:34:50+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8710,7 +8739,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT25-18248&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8855,7 +8884,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01340%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8884,7 +8913,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01339%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8913,7 +8942,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01338%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8942,7 +8971,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01337%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -8971,7 +9000,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01336%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9000,7 +9029,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01335%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9029,7 +9058,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01334%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9058,7 +9087,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01333%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9087,7 +9116,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01332%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9116,7 +9145,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01331%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9145,7 +9174,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01330%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9348,7 +9377,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603659%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9377,7 +9406,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16951&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9406,7 +9435,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-15621&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -9435,7 +9464,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0826-01327%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -10044,7 +10073,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603543%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -10073,7 +10102,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603542%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -10102,7 +10131,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0726-01143%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -10131,7 +10160,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0525-01035%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -10160,7 +10189,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP261643%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -10305,7 +10334,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18919&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -10334,7 +10363,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18350&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -10363,7 +10392,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18349&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -10392,7 +10421,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0526-00667%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -11262,7 +11291,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603588%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -11291,7 +11320,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603587%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -11552,7 +11581,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603597%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -11581,7 +11610,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603573%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -11610,7 +11639,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603571%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -11639,7 +11668,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603570%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -11668,7 +11697,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18458&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -11697,7 +11726,7 @@
       "source_name": "City of Scottsdale Legacy eServices, Issued Building Permit Reports",
       "source_url": "https://eservices.scottsdaleaz.gov/bldgresources/BuildingPermit/Details/324431",
       "first_observed_at": "2026-12-08T07:23:27+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12045,7 +12074,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603580%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12074,7 +12103,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603563%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12103,7 +12132,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603562%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12132,7 +12161,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603559%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12161,7 +12190,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603553%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12190,7 +12219,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603551%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12219,7 +12248,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603549%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12248,7 +12277,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603547%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12277,7 +12306,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603545%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12306,7 +12335,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-19081&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12422,7 +12451,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603541%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12451,7 +12480,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18353&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -12480,7 +12509,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18348&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13002,7 +13031,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603474%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13031,7 +13060,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603446%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13060,7 +13089,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603445%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13089,7 +13118,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603270%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13118,7 +13147,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272602977%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13756,7 +13785,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603516%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13785,7 +13814,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603457%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13814,7 +13843,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603456%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13843,7 +13872,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603455%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13872,7 +13901,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603453%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13901,7 +13930,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603203%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -13930,7 +13959,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603202%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -14249,7 +14278,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603475%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -14278,7 +14307,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603473%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -14307,7 +14336,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603469%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -14336,7 +14365,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18352&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -14510,7 +14539,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603241%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15090,7 +15119,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-18153&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15322,7 +15351,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603431%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15351,7 +15380,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603428%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15380,7 +15409,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603272%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15409,7 +15438,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603271%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15525,7 +15554,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603376%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15554,7 +15583,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603375%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15583,7 +15612,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603371%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15641,7 +15670,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603394%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15670,7 +15699,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603328%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15699,7 +15728,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603327%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15728,7 +15757,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603326%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15757,7 +15786,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603325%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15786,7 +15815,7 @@
       "source_name": "City of Peoria Development Services, Building Permits GIS",
       "source_url": "https://gis.peoriaaz.gov/arcgis/rest/services/Accela/Peoria_Building_Permit_All/MapServer/3/query?f=pjson&where=Permit_Number+%3D+%272603324%27&outFields=B1_PER_SUB_TYPE%2CIssDate%2COBJECTID%2CPermit_Number%2CProject_Address%2CProject_Description%2CProject_Name%2CProject_Status&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:55:59+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15815,7 +15844,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-17867&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15844,7 +15873,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-17288&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15873,7 +15902,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-17281&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -15902,7 +15931,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-10072&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -17091,7 +17120,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-14938&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -17120,7 +17149,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0826-04586%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -17149,7 +17178,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0626-03525%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -17265,7 +17294,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16907&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -17294,7 +17323,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16322&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -17497,7 +17526,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT25-15591&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -17671,7 +17700,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT24-21543&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -17874,7 +17903,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-10492&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -18019,7 +18048,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16910&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -18048,7 +18077,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16320&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -18077,7 +18106,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16316&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -18135,7 +18164,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0626-03447%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -18367,7 +18396,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/85/query?f=pjson&where=NUMBER+%3D+%27TC-RES-0426-02157%27&outFields=ADDRESS%2CCensusCode%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -19179,7 +19208,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16318&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -19208,7 +19237,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-05119&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -19730,7 +19759,7 @@
       "source_name": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81/query?f=pjson&where=NUMBER+%3D+%27TC-COM-0425-00833%27&outFields=ADDRESS%2CISSUEDATE%2CNUMBER%2COBJECTID%2CPROJECTNAME%2CSTATUS%2CVALUE%2CWORKCLASS&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:40:08+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -19962,7 +19991,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16308&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20165,7 +20194,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16310&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20194,7 +20223,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-15872&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20223,7 +20252,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-15865&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20252,7 +20281,7 @@
       "source_name": "City of Mesa Development Services Building Permits",
       "source_url": "https://data.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-13076&%24select=contractor_name%2Cdescription_of_work%2Cissued_date%2Cjob_value%2Cnumber_of_dwellings%2Cpermit_number%2Cproperty_address%2Crowid%2Cstatus%2Ctype_of_work",
       "first_observed_at": "2026-12-05T22:50:02+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20803,7 +20832,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP260691%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20832,7 +20861,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP260780%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20861,7 +20890,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP260695%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20890,7 +20919,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP260620%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20919,7 +20948,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP260261%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20948,7 +20977,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP260104%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -20977,7 +21006,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP252695%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -21006,7 +21035,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP260105%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -21035,7 +21064,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP252739%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -21064,7 +21093,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP252738%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     },
     {
@@ -21093,7 +21122,7 @@
       "source_name": "City of Tempe Building Safety, Building Permits GIS",
       "source_url": "https://services.arcgis.com/lQySeXwbBg53XWDi/ArcGIS/rest/services/building_permits/FeatureServer/0/query?f=pjson&where=PermitNum+%3D+%27BP260606%27&outFields=ContractorCompanyName%2CDescription%2CEstProjectCost%2CHousingUnits%2CIssuedDateDtm%2COBJECTID%2COriginalAddress1%2CPermitClass%2CPermitNum%2CProjectName%2CStatusCurrent&returnGeometry=false",
       "first_observed_at": "2026-12-08T06:30:18+00:00",
-      "last_observed_at": "2026-12-09T22:40:24+00:00",
+      "last_observed_at": "2026-12-10T14:42:42+00:00",
       "revisions": []
     }
   ]
