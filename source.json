@@ -76,6 +76,7 @@
       "attribution": "City of Tucson Planning and Development Services GIS",
       "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer",
       "scope": "City of Tucson verified new commercial building, single-family and duplex permits with official issue dates. Commercial records require consistent structural and Census codes. Residential records require matching Census codes and project descriptions. Trade-only, model, accessory, finals-only, conflicting and restricted records are excluded.",
+      "access_hold": "The City GIS source returned HTTP 403 on December 11, 2026. Prior verified permits are retained. Refresh will resume when a City-authorized recurring source is available.",
       "layers": [
         {
           "source_url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/81",
