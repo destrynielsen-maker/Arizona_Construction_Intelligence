@@ -29,7 +29,10 @@ jobs:
       - name: Test replay and failure behavior
         run: python -m unittest discover -s tests -v
       - name: Verify official control and reconcile output
-        run: python collect.py --acceptance --data "$RUNNER_TEMP/permit-data" --public "$RUNNER_TEMP/permit-public"
+        run: |
+          mkdir -p "$RUNNER_TEMP/permit-data"
+          cp data/permits.json data/source-health.json "$RUNNER_TEMP/permit-data/"
+          python collect.py --acceptance --data "$RUNNER_TEMP/permit-data" --public "$RUNNER_TEMP/permit-public"
 
   publish:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -66,9 +69,54 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Probe uploaded Pages artifact
+        id: probe
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/pages-first
+      - name: Wait for artifact propagation
+        if: steps.probe.outcome == 'failure'
+        run: sleep 12
+      - name: Retry uploaded Pages artifact
+        if: steps.probe.outcome == 'failure'
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/pages-retry
+      - name: Verify uploaded Pages artifact matches generated files
+        env:
+          ARCHIVE_DIR: ${{ steps.probe.outcome == 'success' && 'pages-first' || 'pages-retry' }}
+        shell: python
+        run: |
+          import hashlib
+          import os
+          from pathlib import Path, PurePosixPath
+          import tarfile
+
+          public = Path('public')
+          expected = {p.relative_to(public).as_posix(): hashlib.sha256(p.read_bytes()).digest()
+                      for p in public.rglob('*') if p.is_file()}
+          upload = Path(os.environ['RUNNER_TEMP']) / os.environ['ARCHIVE_DIR'] / 'artifact.tar'
+          with tarfile.open(upload) as archive:
+              uploaded = {}
+              for member in archive:
+                  if member.isdir():
+                      continue
+                  name = PurePosixPath(member.name).as_posix()
+                  if not member.isfile() or name in uploaded or name not in expected:
+                      raise RuntimeError(f'Unexpected Pages archive entry: {name}')
+                  with archive.extractfile(member) as stream:
+                      uploaded[name] = hashlib.file_digest(stream, 'sha256').digest()
+          if not expected or uploaded != expected:
+              raise RuntimeError('Pages archive differs from the generated snapshot')
       - name: Deploy Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Verify exact assets on live Pages and report collection result
         env:
           PAGES_URL: ${{ steps.deployment.outputs.page_url }}
