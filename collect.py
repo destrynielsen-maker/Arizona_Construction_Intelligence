@@ -446,8 +446,7 @@ def write_feeds(folder, config, rows, source):
         write_text(folder / f"{name}.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n{body}\n')
 
 
-def publish(public, data, config, rows, health):
-    attempted = health[0]["last_attempt_at"]
+def publish(public, data, config, rows, health, attempted):
     snapshot = {
         "schema_version": 1,
         "state": config["state"],
@@ -513,6 +512,18 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
         end = as_of or now.astimezone(civil_timezone).date()
         start = end - timedelta(days=source.get("window_days", 90) - 1)
         retained = {key: row for key, row in history.items() if row["issuer"] == issuer}
+        previous = previous_health.get(issuer, {})
+        if hold := source.get("access_hold"):
+            if acceptance:
+                if not retained or not previous.get("last_successful_refresh"):
+                    raise RuntimeError(f"Access hold for {issuer} requires its accepted historical data")
+                for scope in (source, *source.get("layers", [])):
+                    anchor = date.fromisoformat(scope["control"]["date"]) if scope.get("control") else end
+                    check_controls({**source, **scope}, retained, anchor, anchor)
+            held = make_health(source, previous, retained, {}, start, end, previous.get("last_attempt_at"), hold)
+            held.update(status="held", limitation=f"{source['scope']} Collection is on access hold. {hold}")
+            source_health.append(held)
+            continue
         error = None
         coverage = None
         try:
@@ -530,11 +541,11 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
         issuer_history = merge_history(retained, collected, attempted)
         history.update(issuer_history)
         source_health.append(make_health(
-            source, previous_health.get(issuer, {}), issuer_history, collected,
+            source, previous, issuer_history, collected,
             start, end, attempted, error, coverage,
         ))
     rows = sorted(history.values(), key=lambda item: (item["issue_date"], item["key"]), reverse=True)
-    publish(public, data, config, rows, source_health)
+    publish(public, data, config, rows, source_health, attempted)
     if len(source_health) == 1:
         return source_health[0]
     return {"state": config["state"], "sources": source_health}

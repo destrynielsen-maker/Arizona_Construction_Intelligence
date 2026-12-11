@@ -34,6 +34,34 @@ class FirstSourceTests(unittest.TestCase):
         issue = collect.official_date(int(utc_time.timestamp() * 1000), self.config, civil)
         self.assertEqual(issue, date(2026, 10, 21))
 
+    def test_hold_keeps_history_and_skips_transport_during_acceptance(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            data, public = root / "data", root / "public"
+            data.mkdir()
+            issue = date(2026, 11, 24)
+            permit = collect.normalize(self.config, self.config["source_url"], {"ID": "TEST-1", "NAME": "Previously issued"}, issue)
+            observed = "2026-12-10T15:00:00+00:00"
+            attempt = "2026-12-11T14:42:19+00:00"
+            row = collect.merge_history({}, {permit["key"]: permit}, observed)[permit["key"]]
+            (data / "permits.json").write_text(json.dumps({"permits": [row]}), encoding="utf-8")
+            (data / "source-health.json").write_text(json.dumps({"sources": [{"issuer": "Phoenix",
+                "last_attempt_at": attempt, "last_successful_refresh": observed, "latest_collected_record_date": issue.isoformat(),
+                "coverage_start": "2026-11-01", "coverage_end": "2026-11-30"}]}), encoding="utf-8")
+            held = {**self.config, "control": {"id": "TEST-1", "date": issue.isoformat()}, "access_hold": "HTTP 403"}
+            now = datetime(2026, 12, 11, 19, tzinfo=timezone.utc)
+            with patch("collect.pull", side_effect=AssertionError("held source transport used")) as pull:
+                health = collect.run(held, data, public, now.date(), True, now)
+                with self.assertRaisesRegex(RuntimeError, "requires its accepted historical data"):
+                    collect.run(held, root / "empty", root / "unused", now.date(), True, now)
+            pull.assert_not_called()
+            self.assertEqual((health["status"], health["last_attempt_at"], health["last_successful_refresh"]), ("held", attempt, observed))
+            self.assertIsNone(health["collected_count"])
+            published = collect.load_json(public / "data" / "permits.json", {})
+            self.assertEqual(published["generated_at"], now.isoformat(timespec="seconds"))
+            self.assertEqual(published["permits"], [row])
+            self.assertEqual(ET.parse(public / "feeds" / "new-construction.xml").findtext("./channel/item/guid"), row["key"])
+
     @patch("collect.read_arcgis")
     def test_exact_identity_duplicates_fold_and_conflicts_fail(self, read):
         config = dict(self.config, date_format="iso")
