@@ -1,0 +1,31 @@
+{
+  "issuer": "Pima County",
+  "reviewed_at": "2026-12-11T18:28:23-07:00",
+  "reports": [
+    {
+      "agenda_date": "2026-09-30",
+      "agenda_url": "https://content.civicplus.com/api/assets/az-pimacounty/8ccefb10-7c26-4100-a585-817547896337?cache=1800#page=2",
+      "sha256": "a86633bb8052124996f6ce937f1cd9ad06b33c725a697373e5b05c628ba5f1ab",
+      "cases": []
+    },
+    {
+      "agenda_date": "2026-10-28",
+      "agenda_url": "https://content.civicplus.com/api/assets/az-pimacounty/962801fc-6e19-4790-b4eb-52e10ac121f1?cache=1800#page=2",
+      "sha256": "9ac21410767acb1becb01eea227c5078f2d9940ddda8decd3be1888d73c92318",
+      "cases": []
+    },
+    {
+      "agenda_date": "2026-12-09",
+      "agenda_url": "https://content.civicplus.com/api/assets/az-pimacounty/46c5c200-d93f-487c-ae06-8beb131c6247?cache=1800#page=2",
+      "sha256": "2311bca8a35389d848734733e2c4609d35577d6159a72aeb90ac60436feaabc6",
+      "cases": [
+        {
+          "case_id": "P26SP00002",
+          "project_name": "Skyline Country Club, East Saint Andrews Drive specific plan and rezoning",
+          "proposed_dwelling_units": 17,
+          "official_staff_report_url": "https://www.pima.gov/asset/bbcd4a83-971d-4013-bdb3-4f089cd9249a#page=9"
+        }
+      ]
+    }
+  ]
+}

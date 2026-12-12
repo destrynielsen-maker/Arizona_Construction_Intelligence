@@ -15,6 +15,8 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
+import pima_planning
+
 from maricopa_weekly import read_weekly_reports
 from scottsdale_issued import read_issued_homes
 
@@ -447,6 +449,8 @@ def write_feeds(folder, config, rows, source):
 
 
 def publish(public, data, config, rows, health, attempted):
+    intake_file = Path(__file__).with_name("data") / "pima-county-planning-intake.json"
+    planning = pima_planning.verified_snapshot(load_json(intake_file, {}))
     snapshot = {
         "schema_version": 1,
         "state": config["state"],
@@ -468,6 +472,10 @@ def publish(public, data, config, rows, health, attempted):
     area = config["issuer"] if len(health) == 1 else config["state"]
     write_csv_reader(public / "data" / "permits.csv", f"{area} issued building permits")
     write_csv_reader(public / "data" / "source-health.csv", f"{area} source health")
+    planning_path = public / "data" / pima_planning.EXPORT
+    dump_json(planning_path.with_suffix(".json"), planning)
+    write_csv(planning_path.with_suffix(".csv"), pima_planning.FIELDS, planning["observations"])
+    write_text(planning_path.with_suffix(".csv.html"), pima_planning.render_reader(planning))
     feed_config = {
         **config,
         "scope": " ".join(source["scope"] for source in configured_sources(config)),

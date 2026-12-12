@@ -24,3 +24,12 @@ Gilbert coverage includes Town-issued detached homes with Custom and Standardize
 Read source health for the latest official issue date, last collection attempt, and last successful refresh. The dashboard shows issuer-level coverage. Stable identities use state, issuing jurisdiction, and the official permit number.
 
 Pull requests run read-only source checks. Production runs persist retained data and report collection failures without clearing history.
+### Pima County residential planning hearings
+
+The dashboard republishes the reviewed County agenda intake in a separate
+JSON, CSV and reader. Add official meeting agendas to
+`data/pima-county-planning-intake.json` after checking the agenda date,
+site-specific residential case IDs and proposed dwelling counts against their
+staff reports. Preserve the prior reviewed agendas and exact PDF evidence
+pages. Keep an agenda with an empty case list when its published agenda has no
+site-specific residential proposal. A listed hearing is a planning milestone.
