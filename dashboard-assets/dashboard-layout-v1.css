@@ -86,7 +86,7 @@
 .record-metrics:has(#other-type-card[hidden]) {
   grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(11.75rem, 1.7fr);
 }
-#permit-results td[data-label="Issued"] { white-space: nowrap; }
+#permit-results :is(th:nth-child(6), td[data-label="Issued"], td[data-label="Valuation"]) { white-space: nowrap; }
 @media (max-width: 70rem) {
   .record-metrics:has(#other-type-card[hidden]) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
