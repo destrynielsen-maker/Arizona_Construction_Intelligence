@@ -348,6 +348,44 @@
         "date": "2026-11-23"
       },
       "excluded_ids": ["RESD-2026-00642", "COMM-2026-00249", "COMM-2025-00206"]
+    },
+    {
+      "state": "AZ",
+      "issuer": "Queen Creek",
+      "city": "Queen Creek",
+      "county": null,
+      "attribution": "Town of Queen Creek Building Safety, Building Permits Issued",
+      "attribution_url": "https://www.queencreekaz.gov/government/development-services/building-safety",
+      "source_url": "https://aca-prod.accela.com/QC/Report/ReportParameter.aspx?module=Permits&reportID=31206&reportType=LINK_REPORT_LIST",
+      "adapter": "queen_creek_issued_xlsx",
+      "id_field": "permit_number",
+      "date_field": "issue_date",
+      "date_format": "iso",
+      "date_utc_offset_minutes": -420,
+      "window_days": 42,
+      "freshness_days": 21,
+      "fields": {
+        "address": "address",
+        "county": "county",
+        "project_name": "project_name",
+        "description": "description",
+        "permit_type": "permit_type",
+        "source_status": "source_status",
+        "valuation": "valuation",
+        "units": "units"
+      },
+      "classification_field": "classification",
+      "classification_by_value": {
+        "SINGLE_FAMILY": "SINGLE_FAMILY",
+        "MULTIFAMILY": "MULTIFAMILY",
+        "COMMERCIAL": "COMMERCIAL"
+      },
+      "scope": "Partial Town-issued primary construction in Maricopa and Pinal counties. Includes custom and production single-family homes, explicitly identified multifamily buildings and verified new bank and restaurant buildings. Covers the dates in the Town's Building Safety Permits Issued report. Land-use cases, accessory dwellings, tenant work, trade permits and slab-only or foundation-only permits remain separate. Open the report source and search the issue-date window for the permit ID.",
+      "control": {
+        "id": "B26-2852",
+        "date": "2026-12-10"
+      },
+      "excluded_ids": ["B26-2687", "B26-2695", "B26-2674", "B26-2705"]
     }
   ]
 }

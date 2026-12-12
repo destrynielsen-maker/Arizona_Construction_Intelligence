@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 import pima_planning
 
 from maricopa_weekly import read_weekly_reports
+from queen_creek_issued import read_issued_register
 from scottsdale_issued import read_issued_homes
 
 
@@ -324,6 +325,8 @@ def pull_layer(config, start, end, civil_timezone):
     readers = {"arcgis": read_arcgis, "csv": read_csv, "socrata": read_socrata}
     if config["adapter"] == "scottsdale_issued_csv":
         records = read_issued_homes(config, request, start, end)
+    elif config["adapter"] == "queen_creek_issued_xlsx":
+        records = read_issued_register(start, end)
     else:
         records = readers[config["adapter"]](config, start, end)
     return normalize_rows(config, records, start, end, civil_timezone)
