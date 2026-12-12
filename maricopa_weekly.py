@@ -94,17 +94,17 @@ def xml_member(workbook, name):
     return ET.fromstring(workbook.read(name))
 
 
-def worksheet(workbook):
+def worksheet(workbook, *, sheet_name=SHEET_NAME):
     metadata = xml_member(workbook, "xl/workbook.xml")
-    matches = [item for item in metadata.findall(".//{*}sheet") if item.get("name") == SHEET_NAME]
+    matches = [item for item in metadata.findall(".//{*}sheet") if item.get("name") == sheet_name]
     if len(matches) != 1:
-        raise ValueError("Maricopa County issued-permit worksheet was not found exactly once")
+        raise ValueError(f"Issued-permit worksheet {sheet_name!r} was not found exactly once")
     sheet_id = next(value for key, value in matches[0].attrib.items() if key.endswith("}id"))
     relations = xml_member(workbook, "xl/_rels/workbook.xml.rels")
     target = next(item.get("Target", "") for item in relations if item.get("Id") == sheet_id)
     path = PurePosixPath(target.lstrip("/")) if target.startswith("/") else PurePosixPath("xl", target)
     if not re.fullmatch(r"xl/worksheets/[^/]+\.xml", path.as_posix()):
-        raise ValueError("Maricopa County issued-permit worksheet path is invalid")
+        raise ValueError(f"Issued-permit worksheet path for {sheet_name!r} is invalid")
     shared_strings = []
     if "xl/sharedStrings.xml" in workbook.namelist():
         shared_strings = [

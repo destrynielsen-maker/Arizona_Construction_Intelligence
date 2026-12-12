@@ -1,0 +1,29 @@
+name: Verify Queen Creek official issued permits
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/queen-creek-hosted-acceptance.yml'
+      - 'collect.py'
+      - 'maricopa_weekly.py'
+      - 'queen_creek_issued.py'
+      - 'source.json'
+      - 'tests/verify_queen_creek_hosted.py'
+
+permissions:
+  contents: read
+
+jobs:
+  queen-creek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconcile the official report windows and verify retained publication
+        run: python -m tests.verify_queen_creek_hosted
