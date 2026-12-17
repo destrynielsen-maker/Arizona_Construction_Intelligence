@@ -28,6 +28,9 @@ jobs:
           python-version: '3.12'
       - name: Test replay and failure behavior
         run: python -m unittest discover -s tests -v
+      - name: Verify Tempe and Mesa building scopes with isolated fixed windows
+        if: github.head_ref == 'fix/tempe-mesa-issued-buildings'
+        run: python -m tests.verify_tempe_mesa
       - name: Verify official control and reconcile output
         run: |
           mkdir -p "$RUNNER_TEMP/permit-data"

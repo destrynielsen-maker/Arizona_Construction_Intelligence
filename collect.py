@@ -15,6 +15,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
+import mesa_scope
 import pima_planning
 
 from maricopa_weekly import read_weekly_reports
@@ -187,11 +188,20 @@ def socrata(source, **params):
 def filter_by_patterns(config, records):
     include = {field: re.compile(pattern) for field, pattern in config.get("include_patterns", {}).items()}
     exclude = {field: re.compile(pattern) for field, pattern in config.get("exclude_patterns", {}).items()}
-    return [
-        (row, source) for row, source in records
-        if all(regex.search(row[field] or "") for field, regex in include.items())
-        and not any(regex.search(row[field] or "") for field, regex in exclude.items())
-    ]
+    supplemental = config.get("mesa_scope")
+    if supplemental and (config["issuer"] != "Mesa" or config["adapter"] != "socrata"):
+        raise RuntimeError("Mesa scope requires the City building register")
+
+    def selected(row):
+        if any(regex.search(row[field] or "") for field, regex in exclude.items()):
+            return False
+        if supplemental and mesa_scope.reviewed_scope(supplemental, row["description_of_work"]):
+            return True
+        return (not supplemental or bool(include)) and all(
+            regex.search(row[field] or "") for field, regex in include.items()
+        )
+
+    return [(row, source) for row, source in records if selected(row)]
 
 
 def read_socrata(config, start, end):
@@ -294,6 +304,8 @@ def normalize(config, source, row, issued):
         facts["address"] = " ".join(str(part) for part in parts if part) or None
     for field in ("valuation", "units"):
         facts[field] = optional_number(facts[field], field)
+    if config.get("mesa_scope") == "apartments":
+        facts["units"] = mesa_scope.apartment_units(facts["description"], facts["units"])
     facts["city"] = facts["city"] or config.get("city")
     facts["county"] = facts["county"] or config.get("county")
     cl_field = config.get("classification_field")
